@@ -129,7 +129,7 @@ Open the local URL displayed by Vite in your browser (typically `http://localhos
 
 ---
 
-## 🚀 How It Works
+## How It Works
 
 1. Enter the URL of a public GitHub repository.
 2. CommitSense extracts the repository owner and name.
