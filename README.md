@@ -1,10 +1,20 @@
 # CommitSense
 
-**[Live Demo — Try CommitSense](https://commitsense-pi.vercel.app/)**
-
 CommitSense is an open-source contribution intelligence platform designed to save developers time by simplifying the process of exploring GitHub repositories and discovering meaningful contribution opportunities.
 
 Whether you're preparing for programs like **Google Summer of Code (GSoC)**, **LFX Mentorship**, or looking to contribute to open source independently, CommitSense helps you navigate repositories, identify promising issues, and find the right opportunities — all from one dashboard.
+
+---
+
+## Live Demo
+
+🔗 https://commitsense-pi.vercel.app/
+
+---
+
+### Preview
+
+<img width="1470" height="830" alt="Screenshot 2026-12-18 at 1 20 29 PM" src="https://github.com/user-attachments/assets/6f9b56ca-2a63-49b0-832c-1a3c59360951" />
 
 ---
 
