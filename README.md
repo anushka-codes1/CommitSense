@@ -1,4 +1,6 @@
-# CommitSense 
+# CommitSense
+
+**[Live Demo — Try CommitSense](https://commitsense-pi.vercel.app/)**
 
 CommitSense is an open-source contribution intelligence platform designed to save developers time by simplifying the process of exploring GitHub repositories and discovering meaningful contribution opportunities.
 
@@ -72,6 +74,7 @@ CommitSense/
 │   └── ...
 │
 ├── .gitignore
+├── vercel.json
 └── README.md
 ```
 
