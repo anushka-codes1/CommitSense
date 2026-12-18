@@ -98,7 +98,7 @@ function App() {
     setLoading(true);
 
     try {
-      const baseURL = "http://localhost:5001/api";
+      const baseURL = "/api";
 
       const [repoResponse, activityResponse, issuesResponse, pullsResponse] =
         await Promise.all([
